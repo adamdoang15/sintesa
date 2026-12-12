@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SINTESA — Sistem Informasi Terpadu LKP Doa Bangsa
 
-## Getting Started
+Aplikasi web dashboard pengelolaan keuangan dan pengajuan dana divisi LKP Doa Bangsa Cicantayan, dibangun dengan [Next.js](https://nextjs.org) (App Router), React, TypeScript, dan Tailwind CSS.
 
-First, run the development server:
+## Memulai (Development)
+
+Jalankan server development secara lokal (disarankan menggunakan `bun`):
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
 bun dev
+# atau
+npm run dev
+# atau
+yarn dev
+# atau
+pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser untuk melihat hasilnya. Halaman akan diperbarui otomatis saat Anda mengubah kode.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Perintah yang Tersedia
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Berdasarkan `package.json`:
 
-## Learn More
+- `bun dev` — Menjalankan server development (`next dev`)
+- `bun run build` — Membuat build produksi (`next build --webpack`)
+- `bun start` — Menjalankan server hasil build produksi (`next start`)
+- `bun run lint` — Memeriksa kode dengan ESLint (`eslint`)
 
-To learn more about Next.js, take a look at the following resources:
+## Struktur Utama
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `app/` — Halaman, layout dashboard (`dashboard-shell.tsx`, `sidebar.tsx`, `header.tsx`), dan rute modul divisi (Ketua, Bendahara, Sekretaris, Kerumahtanggaan, Kesiswaan, Kurikulum, PJ Humas, PJ Sarpras).
+- `components/` — Komponen UI bersama (seperti rekap pengajuan dan buku kas umum).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Referensi Next.js
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Dokumentasi Next.js](https://nextjs.org/docs) — Pelajari fitur dan API Next.js.
+- [Belajar Next.js](https://nextjs.org/learn) — Tutorial interaktif Next.js.
+- [Dokumentasi Deployment Next.js](https://nextjs.org/docs/app/building-your-application/deploying) — Panduan deployment aplikasi Next.js (misalnya melalui [Vercel](https://vercel.com/new)).
