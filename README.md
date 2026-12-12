@@ -1,6 +1,6 @@
 # SINTESA — Sistem Informasi Terpadu LKP Doa Bangsa
 
-Aplikasi web dashboard pengelolaan keuangan dan pengajuan dana divisi LKP Doa Bangsa Cicantayan, dibangun dengan [Next.js](https://nextjs.org) (App Router), React, TypeScript, dan Tailwind CSS.
+Aplikasi pengelolaan administrasi LKP Doa Bangsa Cicantayan, dibangun dengan [Next.js](https://nextjs.org) (App Router), React, TypeScript, dan Tailwind CSS.
 
 ## Memulai (Development)
 
@@ -18,7 +18,7 @@ pnpm dev
 
 Buka [http://localhost:3000](http://localhost:3000) di browser untuk melihat hasilnya. Halaman akan diperbarui otomatis saat Anda mengubah kode.
 
-## Perintah yang Tersedia
+## Perintah
 
 Berdasarkan `package.json`:
 
@@ -35,5 +35,4 @@ Berdasarkan `package.json`:
 ## Referensi Next.js
 
 - [Dokumentasi Next.js](https://nextjs.org/docs) — Pelajari fitur dan API Next.js.
-- [Belajar Next.js](https://nextjs.org/learn) — Tutorial interaktif Next.js.
 - [Dokumentasi Deployment Next.js](https://nextjs.org/docs/app/building-your-application/deploying) — Panduan deployment aplikasi Next.js (misalnya melalui [Vercel](https://vercel.com/new)).
